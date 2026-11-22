@@ -1,11 +1,11 @@
 {
   "region": "japan",
-  "scannedAt": "2026-11-15T23:06:16.093Z",
+  "scannedAt": "2026-11-22T23:47:30.895Z",
   "source": "OpenStreetMap contributors (ODbL), via Geofabrik",
   "counts": {
-    "sites": 10270,
-    "newSites": 13,
-    "substations": 5235,
-    "lines": 27614
+    "sites": 10284,
+    "newSites": 16,
+    "substations": 5239,
+    "lines": 27632
   }
 }
